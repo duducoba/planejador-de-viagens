@@ -5,6 +5,4 @@ __pycache__/
 .env
 minhas_viagens.json
 
-# Material pessoal de apresentacao
-APRESENTACAO.md
 /output/
